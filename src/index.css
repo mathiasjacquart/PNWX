@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #0d4f8b; /* Bleu médical */
+  --color-secondary: #5eb1ff; /* Bleu clair */
+  --color-dark: #343a40; /* Anthracite */
+  --color-light: #f7f7f7; /* Gris clair */
+  --color-success: #28a745; /* Vert sécurité */
+  --color-accent: #ff7f11; /* Orange accent */
+
+  /* ---------- Typographies ---------- */
+  --font-heading: "Montserrat", sans-serif;
+  --font-body: "Open Sans", sans-serif;
+
+  /* ---------- Breakpoints custom ---------- */
+  --breakpoint-3xl: 120rem;
+
+  /* ---------- Rounding ---------- */
+  --radius-sm: 0.375rem;
+  --radius-md: 0.5rem;
+  --radius-lg: 0.75rem;
+  --radius-xl: 1rem;
+
+  /* ---------- Animations ---------- */
+  --ease-fluid: cubic-bezier(0.3, 0, 0, 1);
+  --ease-snappy: cubic-bezier(0.2, 0, 0, 1);
+}
+
+/* ============================= */
+/* 🌍 Styles globaux */
+/* ============================= */
+
+@layer base {
+  body {
+    font-family: var(--font-body);
+    color: var(--color-dark);
+    background-color: white;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: var(--font-heading);
+  }
+}

@@ -1,0 +1,1058 @@
+[
+  {
+    "id": "APR-REV-001",
+    "name": "Revolution Series Full Overlap Lumbar Support Vest and Skirt",
+    "brand": "Infab",
+    "shortDescription": "A fully overlapping vest combined with a lumbar support belt on the skirt, this offers great protection, and has a Classic fit!",
+    "pricing": {
+      "currency": "USD",
+      "price": 899.0
+    },
+    "images": [
+      {
+        "src": "Accessories/LeadProducts/Aprons/Infab/Revolution/FullOverlapVestSkirt/703F-XS-RL_but.jpg",
+        "alt": "Revolution Series Full Overlap Lumbar Support Vest and Skirt"
+      },
+      {
+        "src": "Accessories/LeadProducts/Aprons/Infab/Revolution/FullOverlapVestSkirt/703F-XS-RL_1.jpg",
+        "alt": "Revolution Series Full Overlap Lumbar Support Vest and Skirt - View 1"
+      },
+      {
+        "src": "Accessories/LeadProducts/Aprons/Infab/Revolution/FullOverlapVestSkirt/703F-XS-RL_2.jpg",
+        "alt": "Revolution Series Full Overlap Lumbar Support Vest and Skirt - View 2"
+      }
+    ],
+    "inventory": {
+      "sku": "INFAB-REV-FOVS-001",
+      "stock": 15
+    },
+    "variants": [
+      { "size": "XS", "leadEquivalent": "0.5mm", "stock": 5 },
+      { "size": "S", "leadEquivalent": "0.5mm", "stock": 4 },
+      { "size": "M", "leadEquivalent": "0.5mm", "stock": 3 },
+      { "size": "L", "leadEquivalent": "0.5mm", "stock": 2 },
+      { "size": "XL", "leadEquivalent": "0.5mm", "stock": 1 }
+    ],
+    "categories": ["Accessories", "Lead Products", "Aprons"],
+    "specifications": {
+      "leadEquivalent": "0.5mm Pb",
+      "material": "KIARMOR core material",
+      "lining": "Cool Wear lining",
+      "features": [
+        "40% greater protection",
+        "Lighter weight",
+        "Moisture-wicking",
+        "Waterproof",
+        "Abrasion resistant",
+        "Flame resistant",
+        "Bacterial resistant"
+      ]
+    }
+  },
+  {
+    "id": "APR-LF-001",
+    "name": "Lightning Fast 24 Hour Ship Frontal Apron",
+    "brand": "Infab",
+    "shortDescription": "LIGHT-NING fast apron ship! Ships in 2-5 business days at receipt of order. 0.50mm LE full front panel for maximum protection.",
+    "pricing": {
+      "currency": "USD",
+      "price": 595.0
+    },
+    "images": [
+      {
+        "src": "Accessories/LeadProducts/Aprons/Infab/LightningFast/UFP_1.jpg",
+        "alt": "Frontal Apron Front View"
+      },
+      {
+        "src": "Accessories/LeadProducts/Aprons/Infab/LightningFast/UFP_2.jpg",
+        "alt": "Frontal Apron Detail"
+      },
+      {
+        "src": "Accessories/LeadProducts/Aprons/Infab/LightningFast/UFP_3.jpg",
+        "alt": "Frontal Apron Side View"
+      },
+      {
+        "src": "Accessories/LeadProducts/Aprons/Infab/LightningFast/UFP_4.jpg",
+        "alt": "Frontal Apron Back View"
+      }
+    ],
+    "inventory": {
+      "sku": "UFP-KI-LF",
+      "stock": 25
+    },
+    "variants": [
+      { "size": "S", "leadEquivalent": "0.50mm", "stock": 8 },
+      { "size": "M", "leadEquivalent": "0.50mm", "stock": 7 },
+      { "size": "L", "leadEquivalent": "0.50mm", "stock": 5 },
+      { "size": "XL", "leadEquivalent": "0.50mm", "stock": 3 },
+      { "size": "XXL", "leadEquivalent": "0.50mm", "stock": 2 }
+    ],
+    "categories": ["Accessories", "Lead Products", "Aprons"],
+    "specifications": {
+      "leadEquivalent": "0.50mm on Front",
+      "coreMaterial": "Ki-Armor Lead Free",
+      "closure": "Hook n Loop",
+      "shipTime": "24 hours",
+      "colorOptions": 6,
+      "sizingOptions": 5,
+      "thyroidCollar": "Optional"
+    }
+  },
+  {
+    "id": "APR-LF-002",
+    "name": "Lightning Fast Vest/Skirt Set",
+    "brand": "Infab",
+    "shortDescription": "Vest/Skirt Set with Ki-Armor Lead Free material. 0.50mm/At Front Overlap, 0.25mm Back. Ships in 24 hours.",
+    "pricing": {
+      "currency": "USD",
+      "price": 895.0
+    },
+    "images": [
+      {
+        "src": "Accessories/LeadProducts/Aprons/Infab/LightningFast/UFP_but.jpg",
+        "alt": "Vest/Skirt Set"
+      }
+    ],
+    "inventory": {
+      "sku": "UVS-KI-LF",
+      "stock": 18
+    },
+    "variants": [
+      { "size": "S", "leadEquivalent": "0.50mm/0.25mm", "stock": 6 },
+      { "size": "M", "leadEquivalent": "0.50mm/0.25mm", "stock": 5 },
+      { "size": "L", "leadEquivalent": "0.50mm/0.25mm", "stock": 4 },
+      { "size": "XL", "leadEquivalent": "0.50mm/0.25mm", "stock": 3 }
+    ],
+    "categories": ["Accessories", "Lead Products", "Aprons"],
+    "specifications": {
+      "leadEquivalent": "0.50mm/At Front Overlap, 0.25mm Back",
+      "coreMaterial": "Ki-Armor Lead Free",
+      "closure": "Hook n Loop",
+      "shipTime": "24 hours"
+    }
+  },
+  {
+    "id": "APR-LF-003",
+    "name": "Lightning Fast Full Wrap Apron",
+    "brand": "Infab",
+    "shortDescription": "Full Wrap apron with Ki-Armor Lead Free material. Complete front and back protection. Ships in 24 hours.",
+    "pricing": {
+      "currency": "USD",
+      "price": 895.0
+    },
+    "images": [
+      {
+        "src": "Accessories/LeadProducts/Aprons/Infab/LightningFast/UFP_but.jpg",
+        "alt": "Full Wrap Apron"
+      }
+    ],
+    "inventory": {
+      "sku": "UFW-KI-LF",
+      "stock": 20
+    },
+    "variants": [
+      { "size": "S", "leadEquivalent": "0.50mm/0.25mm", "stock": 6 },
+      { "size": "M", "leadEquivalent": "0.50mm/0.25mm", "stock": 5 },
+      { "size": "L", "leadEquivalent": "0.50mm/0.25mm", "stock": 5 },
+      { "size": "XL", "leadEquivalent": "0.50mm/0.25mm", "stock": 4 }
+    ],
+    "categories": ["Accessories", "Lead Products", "Aprons"],
+    "specifications": {
+      "leadEquivalent": "0.50mm/At Front Overlap, 0.25mm Back",
+      "coreMaterial": "Ki-Armor Lead Free",
+      "closure": "Hook n Loop",
+      "shipTime": "24 hours"
+    }
+  },
+  {
+    "id": "GLOVE-RR1",
+    "name": "Exam and Surgical Radiation Reducing Gloves",
+    "brand": "Proguard",
+    "shortDescription": "Radiation reducing gloves offering the best protection with the greatest dexterity, sensitivity and comfort. Ideal for Radiology, Cath/Electro Physiology, Orthopedic Surgery.",
+    "pricing": {
+      "currency": "USD",
+      "price": 44.0
+    },
+    "images": [
+      {
+        "src": "Accessories/LeadProducts/Gloves/Proguard/RR1_1.jpg",
+        "alt": "Radiation Reducing Gloves"
+      }
+    ],
+    "inventory": {
+      "sku": "RR1",
+      "stock": 50
+    },
+    "variants": [
+      { "size": "6", "thickness": "0.0088\" (0.24mm)", "stock": 8 },
+      { "size": "6.5", "thickness": "0.0088\" (0.24mm)", "stock": 7 },
+      { "size": "7", "thickness": "0.0088\" (0.24mm)", "stock": 7 },
+      { "size": "7.5", "thickness": "0.0088\" (0.24mm)", "stock": 6 },
+      { "size": "8", "thickness": "0.0088\" (0.24mm)", "stock": 6 },
+      { "size": "8.5", "thickness": "0.0088\" (0.24mm)", "stock": 5 },
+      { "size": "9", "thickness": "0.0088\" (0.24mm)", "stock": 5 },
+      { "size": "9.5", "thickness": "0.0088\" (0.24mm)", "stock": 3 },
+      { "size": "10", "thickness": "0.0088\" (0.24mm)", "stock": 3 }
+    ],
+    "categories": ["Accessories", "Lead Products", "Gloves"],
+    "specifications": {
+      "thickness": "0.0088\" (0.24mm)",
+      "length": "12\"",
+      "material": "Premium pure lead oxide",
+      "features": [
+        "NO latex, NO powder",
+        "Latex-Free and Hypoallergenic",
+        "Anatomically correct curved fingers",
+        "Sterile packaging",
+        "Attenuates up to 30% more direct beam radiation"
+      ],
+      "radiationReduction": {
+        "60kVp": "45%",
+        "80kVp": "35%",
+        "100kVp": "26%",
+        "120kVp": "23%"
+      }
+    }
+  },
+  {
+    "id": "GLOVE-RR2",
+    "name": "Exam and Surgical Radiation Reducing Gloves - Higher Protection",
+    "brand": "Proguard",
+    "shortDescription": "Radiation reducing gloves with 0.012\" thickness for higher protection while maintaining tactile sensitivity.",
+    "pricing": {
+      "currency": "USD",
+      "price": 47.0
+    },
+    "images": [
+      {
+        "src": "Accessories/LeadProducts/Gloves/Proguard/RR1_1.jpg",
+        "alt": "Radiation Reducing Gloves Higher Protection"
+      }
+    ],
+    "inventory": {
+      "sku": "RR2",
+      "stock": 45
+    },
+    "variants": [
+      { "size": "6", "thickness": "0.012\" (0.28mm)", "stock": 7 },
+      { "size": "6.5", "thickness": "0.012\" (0.28mm)", "stock": 6 },
+      { "size": "7", "thickness": "0.012\" (0.28mm)", "stock": 6 },
+      { "size": "7.5", "thickness": "0.012\" (0.28mm)", "stock": 5 },
+      { "size": "8", "thickness": "0.012\" (0.28mm)", "stock": 5 },
+      { "size": "8.5", "thickness": "0.012\" (0.28mm)", "stock": 4 },
+      { "size": "9", "thickness": "0.012\" (0.28mm)", "stock": 4 },
+      { "size": "9.5", "thickness": "0.012\" (0.28mm)", "stock": 4 },
+      { "size": "10", "thickness": "0.012\" (0.28mm)", "stock": 4 }
+    ],
+    "categories": ["Accessories", "Lead Products", "Gloves"],
+    "specifications": {
+      "thickness": "0.012\" (0.28mm)",
+      "length": "12\"",
+      "material": "Premium pure lead oxide",
+      "features": [
+        "NO latex, NO powder",
+        "Latex-Free and Hypoallergenic",
+        "Anatomically correct curved fingers",
+        "Sterile packaging",
+        "Attenuates up to 30% more direct beam radiation"
+      ],
+      "radiationReduction": {
+        "60kVp": "55%",
+        "80kVp": "43%",
+        "100kVp": "35%",
+        "120kVp": "31%"
+      }
+    }
+  },
+  {
+    "id": "GLOVE-RR3",
+    "name": "Higher Protection Radiation Reducing Gloves",
+    "brand": "Proguard",
+    "shortDescription": "Perfect for when a higher protection glove is required. Still maintaining a fair ability for tactile sensitivity, they attenuate up to 59% at 120 kVp.",
+    "pricing": {
+      "currency": "USD",
+      "price": 63.0
+    },
+    "images": [
+      {
+        "src": "Accessories/LeadProducts/Gloves/Proguard/RR3_1.jpg",
+        "alt": "Higher Protection Radiation Reducing Gloves"
+      }
+    ],
+    "inventory": {
+      "sku": "RR3",
+      "stock": 35
+    },
+    "variants": [
+      { "size": "7", "thickness": "0.015\" (0.38mm)", "stock": 5 },
+      { "size": "7.5", "thickness": "0.015\" (0.38mm)", "stock": 4 },
+      { "size": "8", "thickness": "0.015\" (0.38mm)", "stock": 4 },
+      { "size": "8.5", "thickness": "0.015\" (0.38mm)", "stock": 4 },
+      { "size": "9", "thickness": "0.015\" (0.38mm)", "stock": 4 },
+      { "size": "9.5", "thickness": "0.015\" (0.38mm)", "stock": 3 },
+      { "size": "10", "thickness": "0.015\" (0.38mm)", "stock": 3 }
+    ],
+    "categories": ["Accessories", "Lead Products", "Gloves"],
+    "specifications": {
+      "thickness": "0.015\" (0.38mm)",
+      "length": "12\"",
+      "material": "Premium pure lead oxide",
+      "features": [
+        "No latex, no powder",
+        "Latex-free & Hypoallergenic",
+        "Soft-Touch finish",
+        "Anatomically correct curved fingers",
+        "Sterile packaging",
+        "Attenuates up to 50% more direct beam radiation"
+      ],
+      "radiationReduction": {
+        "60kVp": "81%",
+        "80kVp": "69%",
+        "100kVp": "62%",
+        "120kVp": "59%"
+      }
+    }
+  },
+  {
+    "id": "PHANTOM-RF-001",
+    "name": "General R/F QC Phantom",
+    "brand": "PNWX",
+    "shortDescription": "Designed to provide the diagnostic radiologic technologist with an accurate, easy-to-use tool for evaluating the image quality and performance of standard diagnostic radiographic and fluoroscopic imaging systems.",
+    "pricing": {
+      "currency": "USD",
+      "price": 628.0
+    },
+    "images": [
+      {
+        "src": "Accessories/Phantoms/Test/Fluoroscopy/07-647_1.jpg",
+        "alt": "R/F QC Phantom"
+      }
+    ],
+    "inventory": {
+      "sku": "07-647",
+      "stock": 12
+    },
+    "variants": [
+      { "model": "Standard", "description": "R/F QC Phantom", "stock": 8 },
+      {
+        "model": "Custom",
+        "description": "RF QC Phantom with NO COPPER",
+        "stock": 4
+      }
+    ],
+    "categories": ["Accessories", "Phantoms", "Test"],
+    "specifications": {
+      "dimensions": "7 x 7 x 0.56 in (t) (17.78 x 17.78 x 1.42 cm)",
+      "weight": "1.1 lb (0.5 kg)",
+      "features": [
+        "Designed specifically with the radiologic technologist in mind",
+        "Provides an accurate overall evaluation of image quality consistency",
+        "For QC of phototimer and automatic brightness control consistency",
+        "Ideal for use in determining subtle degradation in imaging performance",
+        "Average test time is less than 5 minutes per unit",
+        "For use with radiography, fluoroscopy, and spot films",
+        "Verifies fluoroscopic monitor contrast and brightness adjustment"
+      ],
+      "testPatterns": [
+        "Pie shaped wedges of varying mesh sizes: 20#, 30#, 40#, 60#, 80#, and 100# L/in",
+        "Four low contrast masses of different diameters: 2, 4, 6, and 8 mm",
+        "Density difference patch",
+        "Monitor adjustment squares",
+        "2 mm copper attenuator"
+      ]
+    }
+  },
+  {
+    "id": "PHANTOM-RF-002",
+    "name": "Pro-RF High Res Test Phantom - Wire Mesh Pattern",
+    "brand": "Pro-Project",
+    "shortDescription": "Test phantom for evaluation of high contrast resolution of fluoroscopy system in one exposition. Two options, each consists of eight patterns of wire mesh in a pie shape.",
+    "pricing": {
+      "currency": "USD",
+      "price": 765.0
+    },
+    "images": [
+      {
+        "src": "Accessories/Phantoms/Test/Fluoroscopy/02-111_1.jpg",
+        "alt": "Pro-RF High Res Test Phantom"
+      }
+    ],
+    "inventory": {
+      "sku": "02-112",
+      "stock": 8
+    },
+    "variants": [
+      { "configuration": "Standard", "range": "16 - 60", "stock": 5 },
+      { "configuration": "High-Res", "range": "60 - 150", "stock": 3 }
+    ],
+    "categories": ["Accessories", "Phantoms", "Test"],
+    "specifications": {
+      "dimensions": "180 x 180 x 10 mm",
+      "cover": "PMMA",
+      "configurations": {
+        "standard": "16, 20, 24, 30, 35, 40, 50, 60",
+        "highResolution": "60, 70, 80, 90, 100, 110, 120, 150"
+      },
+      "compliance": ["IEC 61223-3-1", "CE certified"],
+      "application": "Fluoroscopy"
+    }
+  },
+  {
+    "id": "PHANTOM-RF-003",
+    "name": "Pro-Fluo 150 Fluoroscopy Test Tool",
+    "brand": "Pro-Project",
+    "shortDescription": "Dedicated for acceptance and constancy tests of radiography and fluoroscopy equipment according to the new DIN 6868-150 standard.",
+    "pricing": {
+      "currency": "USD",
+      "price": 1895.0
+    },
+    "images": [
+      {
+        "src": "Accessories/Phantoms/Test/Fluoroscopy/02-115_1.jpg",
+        "alt": "Pro-Fluo 150 Phantom"
+      },
+      {
+        "src": "Accessories/Phantoms/Test/Fluoroscopy/02-115_2.jpg",
+        "alt": "Pro-Fluo 150 Detail"
+      },
+      {
+        "src": "Accessories/Phantoms/Test/Fluoroscopy/02-115_3.jpg",
+        "alt": "Pro-Fluo 150 Components"
+      }
+    ],
+    "inventory": {
+      "sku": "02-115",
+      "stock": 5
+    },
+    "variants": [
+      { "model": "Standard", "includes": "Cone", "stock": 4 },
+      { "model": "With Rack", "includes": "Cone + Optional Rack", "stock": 1 }
+    ],
+    "categories": ["Accessories", "Phantoms", "Test"],
+    "specifications": {
+      "dimensions": "308 x 308 x 18.5mm",
+      "copperPlate": "1.5mm thick with mesh pattern embedded in PMMA",
+      "totalPMMAThickness": "17mm",
+      "features": [
+        "17-step copper wedge (thickness 0.0mm to 3.48mm) with additional low contrast details (4mm diameter)",
+        "8 low contrast elements (10mm diameter)",
+        "Pattern for line pair resolution evaluation (from 0.6 to 5.0 LP/mm)",
+        "Markings to determine the size and position of the effective radiation field",
+        "Cone for perpendicular X-Ray beam control in the range of 0° ÷ 1.5°"
+      ],
+      "compliance": ["IEC 61223-3-1", "DIN 6868-150", "CE certified"],
+      "measurements": [
+        "Collimation/Beam Alignment",
+        "Position & Size of the Effective Radiation Field",
+        "Dynamic Range",
+        "Spatial Resolution",
+        "Contrast Resolution",
+        "Homogeneity",
+        "Beam Quality"
+      ]
+    }
+  },
+  {
+    "id": "GRID-001",
+    "name": "Standard X-Ray Grid - 8x10\" - 8:1 Ratio",
+    "brand": "Soyee",
+    "shortDescription": "Superior construction of lead strips and aluminum inter-spacers, with smooth, enameled aluminum covers, sealed against dirt and moisture.",
+    "pricing": {
+      "currency": "USD",
+      "price": 0
+    },
+    "images": [
+      { "src": "Parts/Grids/11432_1.jpg", "alt": "Standard X-Ray Grid" },
+      { "src": "Parts/Grids/11432_2.gif", "alt": "Grid Detail" }
+    ],
+    "inventory": {
+      "sku": "11432",
+      "stock": 0
+    },
+    "variants": [
+      {
+        "size": "9\"x11\" (8\"x10\")",
+        "ratio": "8:1",
+        "focalDistance": "34\"-44\"",
+        "stock": 0
+      },
+      {
+        "size": "9\"x11\" (8\"x10\")",
+        "ratio": "8:1",
+        "focalDistance": "40\"-72\"",
+        "stock": 0
+      },
+      {
+        "size": "9\"x11\" (8\"x10\")",
+        "ratio": "8:1",
+        "focalDistance": "62\"-72\"",
+        "stock": 0
+      }
+    ],
+    "categories": ["Parts", "Grids"],
+    "specifications": {
+      "gridSize": "9\"x11\" (8\"x10\")",
+      "ratio": "8:1",
+      "focalDistance": "34\"-44\", 40\"-72\", or 62\"-72\"",
+      "lineDensity": "103 lpi",
+      "construction": "Lead strips and aluminum inter-spacers",
+      "covers": "Smooth, enameled aluminum covers",
+      "features": [
+        "Sealed against dirt and moisture",
+        "May also be ordered with carbon fiber composite covers",
+        "Can be installed in various forms of grid encasements"
+      ],
+      "materials": {
+        "aluminumStrips": "Purity of 99.99%, thickness tolerance of ±0.02mm",
+        "leadStrips": "Purity of 99.85%, thickness tolerance of ±0.001mm"
+      }
+    }
+  },
+  {
+    "id": "GRID-002",
+    "name": "Ultra-High Line X-Ray Grid - 8x10\" - 6:1 Ratio",
+    "brand": "Soyee",
+    "shortDescription": "Ultra-High Line X-Ray Grids for Digital CR and DR Applications. Higher line density for improved image quality.",
+    "pricing": {
+      "currency": "USD",
+      "price": 0
+    },
+    "images": [
+      { "src": "Parts/Grids/11432_1.jpg", "alt": "Ultra-High Line Grid" }
+    ],
+    "inventory": {
+      "sku": "11322-7",
+      "stock": 0
+    },
+    "variants": [
+      {
+        "size": "9\"x11\"(8\"x10\")",
+        "ratio": "6:1",
+        "lineDensity": "178lpi",
+        "focalDistance": "34\"-44\"",
+        "stock": 0
+      },
+      {
+        "size": "9\"x11\"(8\"x10\")",
+        "ratio": "6:1",
+        "lineDensity": "178lpi",
+        "focalDistance": "40\"-72\"",
+        "stock": 0
+      },
+      {
+        "size": "9\"x11\"(8\"x10\")",
+        "ratio": "6:1",
+        "lineDensity": "178lpi",
+        "focalDistance": "62\"-72\"",
+        "stock": 0
+      }
+    ],
+    "categories": ["Parts", "Grids"],
+    "specifications": {
+      "gridSize": "9\"x11\"(8\"x10\")",
+      "ratio": "6:1",
+      "lineDensity": "178lpi or 200lpi",
+      "focalDistance": "34\"-44\", 40\"-72\", or 62\"-72\"",
+      "application": "Digital CR and DR Applications",
+      "features": [
+        "Higher line density for improved image quality",
+        "Optimized for digital imaging systems"
+      ]
+    }
+  },
+  {
+    "id": "TEST-ECC-815",
+    "name": "Model 815 kVp and Time Meter",
+    "brand": "Electronic Control Concepts (ECC)",
+    "shortDescription": "A proven and reliable X-Ray Test instrument for the measurement of kVp and Exposure Time.",
+    "pricing": {
+      "currency": "USD",
+      "price": 0
+    },
+    "images": [
+      {
+        "src": "Equipment/Test/X-Ray/ECC/815_but.jpg",
+        "alt": "Model 815 kVp and Time Meter"
+      }
+    ],
+    "inventory": {
+      "sku": "ECC-815",
+      "stock": 10
+    },
+    "variants": [],
+    "categories": ["Equipment", "Test", "X-Ray"],
+    "specifications": {
+      "measurements": ["kVp (kilovoltage peak)", "Exposure Time"],
+      "type": "X-Ray Test Instrument",
+      "reliability": "Proven and reliable"
+    }
+  },
+  {
+    "id": "TEST-ECC-820",
+    "name": "Model 820 kVp, mA, and mAs Meter",
+    "brand": "Electronic Control Concepts (ECC)",
+    "shortDescription": "Electronic Control Concepts kVp / mAs Meter combines all the features of our Model 815 kVp Meter, and adds the mA and mAs measurement function in one compact unit.",
+    "pricing": {
+      "currency": "USD",
+      "price": 0
+    },
+    "images": [
+      {
+        "src": "Equipment/Test/X-Ray/ECC/820_but.jpg",
+        "alt": "Model 820 kVp, mA, and mAs Meter"
+      }
+    ],
+    "inventory": {
+      "sku": "ECC-820",
+      "stock": 8
+    },
+    "variants": [],
+    "categories": ["Equipment", "Test", "X-Ray"],
+    "specifications": {
+      "measurements": [
+        "kVp (kilovoltage peak)",
+        "mA (milliamperage)",
+        "mAs (milliampere-seconds)",
+        "Exposure Time"
+      ],
+      "type": "X-Ray Test Instrument",
+      "features": [
+        "Combines Model 815 features",
+        "Compact unit",
+        "All-in-one measurement"
+      ]
+    }
+  },
+  {
+    "id": "THYROID-UST-S1",
+    "name": "No Binding Thyroid Collar",
+    "brand": "Infab",
+    "shortDescription": "No Binding Thyroid Collar. Not Sold Separately. Hook n Loop closure. 0.50mm protection.",
+    "pricing": {
+      "currency": "USD",
+      "price": 98.0
+    },
+    "images": [
+      {
+        "src": "Accessories/LeadProducts/Thyroid_but2.jpg",
+        "alt": "Thyroid Collar"
+      }
+    ],
+    "inventory": {
+      "sku": "UST-S1",
+      "stock": 30
+    },
+    "variants": [
+      { "size": "Universal", "leadEquivalent": "0.50mm", "stock": 30 }
+    ],
+    "categories": ["Accessories", "Lead Products", "Thyroid Collars"],
+    "specifications": {
+      "leadEquivalent": "0.50mm",
+      "material": "Lead Free",
+      "closure": "Hook n Loop",
+      "shipTime": "24 hours",
+      "note": "Not Sold Separately - typically included with apron orders"
+    }
+  },
+  {
+    "id": "SLEEVE-RR-SLV",
+    "name": "Surgical Radiation Reducing Sleeves",
+    "brand": "Proguard",
+    "shortDescription": "When used in conjunction with the PROGUARD Radiation Reducing Procedure Glove creates an attenuative barrier from your fingertips to your biceps from scatter radiation.",
+    "pricing": {
+      "currency": "USD",
+      "price": 87.0
+    },
+    "images": [
+      {
+        "src": "Accessories/LeadProducts/Gloves/Proguard/SL-S_1.jpg",
+        "alt": "Radiation Reducing Sleeves"
+      },
+      {
+        "src": "Accessories/LeadProducts/Gloves/Proguard/SL-S_2.jpg",
+        "alt": "Sleeves Detail"
+      }
+    ],
+    "inventory": {
+      "sku": "RR-SLV",
+      "stock": 40
+    },
+    "variants": [
+      { "size": "Small", "gloveSize": "6 - 7", "stock": 12 },
+      { "size": "Medium", "gloveSize": "7 - 8", "stock": 15 },
+      { "size": "Large", "gloveSize": "8 - 9", "stock": 13 }
+    ],
+    "categories": ["Accessories", "Lead Products", "Gloves"],
+    "specifications": {
+      "thickness": "0.012\" / .30mm",
+      "features": [
+        "Latex free - reducing proteins, antigens and irritation",
+        "Lightweight material reduces arm fatigue",
+        "Extreme flexibility does not restrict movement or dexterity",
+        "Available in three sizes for a comfortable fit"
+      ],
+      "radiationReduction": {
+        "60KVP": "55%",
+        "80KVP": "43%",
+        "100KVP": "35%",
+        "120KVP": "31%"
+      },
+      "applications": [
+        "Ablations",
+        "PTCA's",
+        "Biliary Drainage",
+        "ICD's",
+        "Stents",
+        "TIPS",
+        "Pacemakers",
+        "Vascular Procedures",
+        "Lead Extractions"
+      ]
+    }
+  },
+  {
+    "id": "CASSETTE-AL-001",
+    "name": "Aluminum X-Ray Cassette",
+    "brand": "PNWX",
+    "shortDescription": "Lightweight aluminum cassette for standard X-ray imaging. Durable construction with smooth operation.",
+    "pricing": {
+      "currency": "USD",
+      "price": 125.0
+    },
+    "images": [
+      {
+        "src": "Accessories/Cassettes/AlCassettes_but.jpg",
+        "alt": "Aluminum X-Ray Cassette"
+      }
+    ],
+    "inventory": {
+      "sku": "AL-CASS-001",
+      "stock": 35
+    },
+    "variants": [
+      { "size": "8x10", "stock": 10 },
+      { "size": "10x12", "stock": 12 },
+      { "size": "14x17", "stock": 8 },
+      { "size": "11x14", "stock": 5 }
+    ],
+    "categories": ["Accessories", "Cassettes"],
+    "specifications": {
+      "material": "Aluminum",
+      "construction": "Lightweight and durable",
+      "sizes": ["8x10", "10x12", "11x14", "14x17"]
+    }
+  },
+  {
+    "id": "VIEWBOX-STD-001",
+    "name": "Standard X-Ray Viewbox",
+    "brand": "PNWX",
+    "shortDescription": "Professional X-ray viewbox with even illumination for accurate film reading.",
+    "pricing": {
+      "currency": "USD",
+      "price": 0
+    },
+    "images": [
+      {
+        "src": "Equipment/viewbox_but.jpg",
+        "alt": "Standard X-Ray Viewbox"
+      }
+    ],
+    "inventory": {
+      "sku": "VB-STD-001",
+      "stock": 15
+    },
+    "variants": [
+      { "size": "Single", "stock": 5 },
+      { "size": "2-Bank", "stock": 4 },
+      { "size": "4-Bank", "stock": 3 },
+      { "size": "6-Bank", "stock": 3 }
+    ],
+    "categories": ["Equipment", "Viewing"],
+    "specifications": {
+      "illumination": "Even, consistent lighting",
+      "sizes": "Multiple configurations available",
+      "application": "X-ray film viewing"
+    }
+  },
+  {
+    "id": "CLEANER-SCREEN-001",
+    "name": "Screen Cleaner for CR Plates",
+    "brand": "PNWX",
+    "shortDescription": "Professional cleaning solution for CR imaging plates. Removes dust, fingerprints, and artifacts.",
+    "pricing": {
+      "currency": "USD",
+      "price": 45.0
+    },
+    "images": [
+      {
+        "src": "Supplies/Cleaners/CleenScreen_but.jpg",
+        "alt": "Screen Cleaner for CR Plates"
+      }
+    ],
+    "inventory": {
+      "sku": "CLEAN-CR-001",
+      "stock": 50
+    },
+    "variants": [
+      { "size": "16oz", "stock": 20 },
+      { "size": "32oz", "stock": 18 },
+      { "size": "Gallon", "stock": 12 }
+    ],
+    "categories": ["Supplies", "Cleaners"],
+    "specifications": {
+      "application": "CR imaging plate cleaning",
+      "features": [
+        "Removes dust and fingerprints",
+        "Prevents artifacts",
+        "Safe for imaging plates",
+        "Non-abrasive formula"
+      ]
+    }
+  },
+  {
+    "id": "GRID-RALCO-001",
+    "name": "Ralco X-Ray Grid",
+    "brand": "Ralco",
+    "shortDescription": "High-quality X-ray grid for improved image contrast and scatter reduction.",
+    "pricing": {
+      "currency": "USD",
+      "price": 0
+    },
+    "images": [
+      {
+        "src": "Parts/Grids/11432_1.jpg",
+        "alt": "Ralco X-Ray Grid"
+      },
+      {
+        "src": "Parts/Grids/11432_2.gif",
+        "alt": "Grid Detail"
+      }
+    ],
+    "inventory": {
+      "sku": "GRID-RAL-001",
+      "stock": 8
+    },
+    "variants": [
+      { "size": "8x10", "ratio": "8:1", "stock": 3 },
+      { "size": "10x12", "ratio": "8:1", "stock": 2 },
+      { "size": "14x17", "ratio": "8:1", "stock": 3 }
+    ],
+    "categories": ["Parts", "Grids"],
+    "specifications": {
+      "ratio": "8:1",
+      "lineDensity": "103 lpi",
+      "construction": "Lead strips and aluminum inter-spacers"
+    }
+  },
+  {
+    "id": "SURVEY-ASM-990",
+    "name": "ASM-990 Survey Meter",
+    "brand": "Ludlum",
+    "shortDescription": "Professional radiation survey meter for accurate dose rate measurements.",
+    "pricing": {
+      "currency": "USD",
+      "price": 0
+    },
+    "images": [
+      {
+        "src": "Equipment/Test/ASM-990_but.jpg",
+        "alt": "ASM-990 Survey Meter"
+      }
+    ],
+    "inventory": {
+      "sku": "ASM-990",
+      "stock": 12
+    },
+    "variants": [],
+    "categories": ["Equipment", "Test"],
+    "specifications": {
+      "type": "Radiation Survey Meter",
+      "measurements": ["Dose rate", "Total dose"],
+      "display": "Digital LCD",
+      "battery": "Rechargeable"
+    }
+  },
+  {
+    "id": "CD-PACKAGING-001",
+    "name": "CD/DVD Packaging Solutions",
+    "brand": "PNWX",
+    "shortDescription": "Professional CD and DVD packaging for medical imaging distribution. Custom printing available.",
+    "pricing": {
+      "currency": "USD",
+      "price": 0
+    },
+    "images": [
+      {
+        "src": "Supplies/CD-DVD/CPTCC-1000_but.jpg",
+        "alt": "CD/DVD Packaging"
+      }
+    ],
+    "inventory": {
+      "sku": "CD-PKG-001",
+      "stock": 100
+    },
+    "variants": [
+      { "type": "Sleeve", "stock": 40 },
+      { "type": "Jewel Case", "stock": 30 },
+      { "type": "Wallet", "stock": 30 }
+    ],
+    "categories": ["Supplies", "CD-DVD"],
+    "specifications": {
+      "options": [
+        "Generic packaging",
+        "Custom printing available",
+        "Multiple styles",
+        "Bulk ordering available"
+      ]
+    }
+  },
+  {
+    "id": "PHANTOM-CT-001",
+    "name": "CT Performance Phantom",
+    "brand": "PNWX",
+    "shortDescription": "Comprehensive CT performance phantom for quality assurance testing and calibration.",
+    "pricing": {
+      "currency": "USD",
+      "price": 0
+    },
+    "images": [
+      {
+        "src": "Accessories/Phantoms/Test/CT/Performance/76-410-4130_but.jpg",
+        "alt": "CT Performance Phantom"
+      },
+      {
+        "src": "Accessories/Phantoms/Test/CT/Performance/76-410-4130_1.jpg",
+        "alt": "CT Phantom Detail 1"
+      },
+      {
+        "src": "Accessories/Phantoms/Test/CT/Performance/76-410-4130_2.jpg",
+        "alt": "CT Phantom Detail 2"
+      }
+    ],
+    "inventory": {
+      "sku": "CT-PHAN-001",
+      "stock": 6
+    },
+    "variants": [
+      { "model": "Standard", "stock": 4 },
+      { "model": "Advanced", "stock": 2 }
+    ],
+    "categories": ["Accessories", "Phantoms", "Test"],
+    "specifications": {
+      "application": "CT quality assurance",
+      "tests": [
+        "Spatial resolution",
+        "Contrast resolution",
+        "Noise",
+        "Uniformity",
+        "Slice thickness"
+      ]
+    }
+  },
+  {
+    "id": "CLEANER-SANITIZER-001",
+    "name": "HS-4x Sanitizer",
+    "brand": "PNWX",
+    "shortDescription": "High-strength sanitizer for medical equipment cleaning. Effective against bacteria and viruses.",
+    "pricing": {
+      "currency": "USD",
+      "price": 38.0
+    },
+    "images": [
+      {
+        "src": "Supplies/Cleaners/Sanitizer/HS-4x_but.jpg",
+        "alt": "HS-4x Sanitizer"
+      }
+    ],
+    "inventory": {
+      "sku": "SAN-HS4X-001",
+      "stock": 45
+    },
+    "variants": [
+      { "size": "16oz", "stock": 15 },
+      { "size": "32oz", "stock": 18 },
+      { "size": "Gallon", "stock": 12 }
+    ],
+    "categories": ["Supplies", "Cleaners"],
+    "specifications": {
+      "application": "Medical equipment sanitization",
+      "features": [
+        "Bacterial and viral protection",
+        "Fast-acting formula",
+        "Safe for medical surfaces",
+        "Non-corrosive"
+      ]
+    }
+  },
+  {
+    "id": "COLLIMATOR-RALCO-001",
+    "name": "Ralco X-Ray Collimator",
+    "brand": "Ralco",
+    "shortDescription": "Precision X-ray collimator for accurate beam control and patient dose reduction.",
+    "pricing": {
+      "currency": "USD",
+      "price": 0
+    },
+    "images": [
+      {
+        "src": "Parts/Collimators/Ralco/R221A_but.jpg",
+        "alt": "Ralco X-Ray Collimator"
+      },
+      {
+        "src": "Parts/Collimators/Ralco/R221A_1.jpg",
+        "alt": "Collimator Detail"
+      }
+    ],
+    "inventory": {
+      "sku": "COLL-RAL-001",
+      "stock": 10
+    },
+    "variants": [
+      { "model": "R221A", "stock": 5 },
+      { "model": "R221B", "stock": 5 }
+    ],
+    "categories": ["Parts", "Collimators"],
+    "specifications": {
+      "type": "X-Ray Collimator",
+      "features": [
+        "Precise beam control",
+        "Patient dose reduction",
+        "Durable construction"
+      ]
+    }
+  },
+  {
+    "id": "WIPE-LFW-001",
+    "name": "LFW-2P Cleaning Wipes",
+    "brand": "PNWX",
+    "shortDescription": "Professional cleaning wipes for medical imaging equipment. Lint-free and non-abrasive.",
+    "pricing": {
+      "currency": "USD",
+      "price": 28.0
+    },
+    "images": [
+      {
+        "src": "Supplies/Cleaners/Wipes/LFW-2P_but.jpg",
+        "alt": "LFW-2P Cleaning Wipes"
+      }
+    ],
+    "inventory": {
+      "sku": "WIPE-LFW-001",
+      "stock": 60
+    },
+    "variants": [
+      { "size": "50 count", "stock": 25 },
+      { "size": "100 count", "stock": 20 },
+      { "size": "200 count", "stock": 15 }
+    ],
+    "categories": ["Supplies", "Cleaners"],
+    "specifications": {
+      "features": [
+        "Lint-free",
+        "Non-abrasive",
+        "Safe for sensitive equipment",
+        "Pre-moistened"
+      ]
+    }
+  }
+]
