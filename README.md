@@ -2,7 +2,7 @@
 
 ## 1. Structure du projet
 
-Le projet est une application **React** organisée de manière modulaire afin de faciliter la lisibilité et la maintenance du code.
+Le projet est une application **React** 
 
 - `src/`
     - `components/` : composants réutilisables (Header, Footer, etc.)
@@ -52,4 +52,4 @@ Ces choix technologiques s’inscrivent dans une démarche de modernisation d’
 
 Le travail a commencé par une réflexion commune sur le **design global**, incluant la charte graphique, les wireframes, le zoning et les maquettes.
 
-Ensuite, chaque membre du binôme a pris en charge le développement d’une ou plusieurs pages dédiées, tout en respectant l’identité visuelle et les choix ergonomiques définis ensemble.
+Ensuite, chaque membre du binôme a pris en charge la conception et le production d’une ou plusieurs pages dédiées, en tenant compte des choix ergonomiques définis ensemble.
